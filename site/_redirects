@@ -1,0 +1,7 @@
+# Pages from the old fund site: send visitors (and search engines) to the new home page.
+/team             /  301
+/team.html        /  301
+/investors        /  301
+/investors.html   /  301
+/demo             /  301
+/demo/*           /  301
